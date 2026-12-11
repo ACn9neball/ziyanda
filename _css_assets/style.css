@@ -1,0 +1,797 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  --warm-white: #f7f4ef;
+  --off-white: #fbf9f6;
+  --charcoal: #1e1e1d;
+  --sand-beige: #d7c5aa;
+  --terracotta: #b86f52;
+  --olive-green: #69705a;
+  --soft-grey: #e7e3dd;
+  --white: #ffffff;
+  --shadow: 0 18px 40px rgba(30, 30, 29, 0.08);
+  --radius: 18px;
+  --transition: all 0.28s ease;
+  --font-heading: "Playfair Display", serif; /* FIXED: was missing */
+  --font-body: "Montserrat", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--warm-white);
+  color: var(--charcoal);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+ul,
+ol {
+  list-style: none;
+}
+p {
+  font-size: 1rem;
+  color: rgba(30, 30, 29, 0.8);
+}
+
+.container {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+/* ===== HEADER ===== */
+.site-header {
+  background: rgba(255, 255, 255, 0.96);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid rgba(30, 30, 29, 0.04);
+}
+.top-strip {
+  background: var(--charcoal);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.72rem;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+}
+.top-strip .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 0;
+}
+
+.brand-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1rem 0;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+.brand-mark {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--terracotta), #d08863);
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.brand-text strong {
+  font-family: var(--font-heading);
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+  font-size: 1.6rem;
+}
+.brand-text span {
+  font-size: 0.68rem;
+  letter-spacing: 0.14rem;
+  text-transform: uppercase;
+  color: rgba(30, 30, 29, 0.68);
+}
+
+/* FIXED: Menu button styles - was missing */
+.menu-toggle {
+  display: none;
+  background: var(--charcoal);
+  color: #fff;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.4rem;
+  padding: 0.85rem 0 1.1rem;
+  border-top: 1px solid rgba(30, 30, 29, 0.06);
+}
+.main-nav a {
+  position: relative;
+  padding-bottom: 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: rgba(30, 30, 29, 0.8);
+}
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--terracotta);
+  transition: width 0.25s ease;
+}
+.main-nav a:hover::after,
+.main-nav a.active::after {
+  width: 100%;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background:
+    linear-gradient(rgba(18, 18, 18, 0.38), rgba(18, 18, 18, 0.38)),
+    url(../_images/sleep.jpg) center/cover no-repeat;
+  min-height: 72vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: var(--white);
+}
+.hero-content {
+  max-width: 760px;
+  padding: 4rem 1rem;
+}
+.eyebrow {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--white);
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+.hero h1,
+.section-heading h2,
+.banner-copy h2,
+.page-hero h1,
+.produc-card h3,
+.service-card h3,
+.portfolio-card h3,
+.form-card h3 {
+  font-family: var(--font-heading);
+}
+.hero h1 {
+  font-size: clamp(2.7rem, 4vw, 5rem);
+  line-height: 1.04;
+  margin-bottom: 1.1rem;
+}
+.hero p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.08rem;
+}
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 52px;
+  padding: 0.9rem 1.6rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.btn-primary {
+  background: var(--terracotta);
+  color: var(--white);
+  box-shadow: 0 12px 24px rgba(184, 111, 82, 0.22);
+}
+.btn-primary:hover {
+  background: #a55d44;
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* ===== SECTIONS - FIXED: removed duplicate generic `section` rule that was breaking padding */
+.section {
+  padding: 5.5rem 0;
+}
+.section.muted {
+  background: rgba(215, 197, 170, 0.18);
+}
+.section-heading {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.section-heading .eyebrow {
+  background: rgba(184, 111, 82, 0.1);
+  border-color: rgba(184, 111, 82, 0.18);
+  color: var(--terracotta);
+  margin-bottom: 0.9rem;
+}
+.section-heading h2 {
+  font-size: clamp(2rem, 3vw, 3rem);
+  margin-bottom: 0.7rem;
+}
+.section-heading p {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+/* ===== GRIDS - FIXED: kept only ONE definition each */
+.rooms-grid,
+.product-grid,
+.services-grid,
+.portfolio-grid,
+.stats-grid,
+.testimonial-grid,
+.contact-grid,
+.info-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+.rooms-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.product-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.services-grid,
+.portfolio-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.testimonial-grid,
+.info-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.room-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  min-height: 320px;
+  box-shadow: var(--shadow);
+}
+.room-card img {
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+.room-card:hover img {
+  transform: scale(1.04);
+}
+.room-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(30, 30, 29, 0.1),
+    rgba(30, 30, 29, 0.72)
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 1.5rem;
+}
+.room-overlay h3 {
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 1.7rem;
+}
+
+.product-card,
+.service-card,
+.portfolio-card,
+.info-card,
+.testimonial-card,
+.form-card,
+.contact-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  border: 1px solid rgba(30, 30, 29, 0.05);
+}
+.product-image {
+  height: 280px;
+  overflow: hidden;
+  background: var(--soft-grey);
+}
+.product-image img {
+  height: 100%;
+  object-fit: cover;
+}
+.product-info {
+  padding: 1.3rem 1.2rem 1.5rem;
+}
+.product-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-bottom: 0.4rem;
+  color: rgba(30, 30, 29, 0.7);
+  font-size: 0.72rem;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+}
+.product-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.price {
+  color: var(--terracotta);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.product-info p {
+  margin-bottom: 1rem;
+}
+.link-btn {
+  color: var(--charcoal);
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.feature-panel {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  background: linear-gradient(
+    135deg,
+    rgba(215, 197, 170, 0.26),
+    rgba(255, 255, 255, 0.68)
+  );
+  border-radius: 30px;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+.banner-copy h2,
+.content-block h2,
+.page-hero h1 {
+  font-size: clamp(2.1rem, 3vw, 3.2rem);
+  margin-bottom: 1rem;
+}
+.banner-copy p,
+.content-block p {
+  margin-bottom: 1.3rem;
+}
+.stats-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: center;
+}
+.stat-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 18px;
+  border: 1px solid rgba(30, 30, 29, 0.06);
+  padding: 1.5rem;
+  min-height: 150px;
+}
+.stat-card strong {
+  display: block;
+  font-size: clamp(2rem, 3vw, 3rem);
+  color: var(--terracotta);
+  font-family: var(--font-heading);
+  margin-bottom: 0.5rem;
+}
+
+.testimonial-card {
+  padding: 1.6rem;
+}
+.testimonial-card p {
+  font-size: 0.98rem;
+  margin-bottom: 1rem;
+}
+.testimonial-card strong {
+  display: block;
+  margin-top: 1rem;
+}
+
+.cta-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  background: var(--charcoal);
+  color: var(--white);
+  border-radius: 26px;
+  padding: 2rem 2.2rem;
+}
+.cta-banner h3 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  margin-bottom: 0.5rem;
+}
+.cta-banner p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.page-hero {
+  background:
+    linear-gradient(rgba(30, 30, 29, 0.45), rgba(30, 30, 29, 0.45)),
+    url("../_images/house.jpg") center/cover no-repeat;
+  color: var(--white);
+  padding: 5rem 0;
+}
+.page-hero .container {
+  max-width: 760px;
+}
+.page-hero p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.content-block {
+  padding: 4.5rem 0;
+}
+.info-card {
+  padding: 1.5rem;
+}
+.info-card h3,
+.service-card h3,
+.portfolio-card h3,
+.contact-card h3 {
+  font-size: 1.35rem;
+  margin: 0.8rem 0 0.6rem;
+}
+.icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: rgba(184, 111, 82, 0.12);
+  color: var(--terracotta);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.service-card,
+.portfolio-card {
+  padding: 1.5rem;
+}
+.service-card ul,
+.portfolio-card ul,
+.footer-links {
+  margin-top: 1rem;
+}
+.service-card li,
+.portfolio-card li,
+.footer-links li {
+  position: relative;
+  padding-left: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: rgba(30, 30, 29, 0.78);
+}
+.service-card li::before,
+.portfolio-card li::before,
+.footer-links li::before {
+  content: "•";
+  color: var(--terracotta);
+  position: absolute;
+  left: 0;
+}
+
+/* FIXED: Added classes you used in HTML */
+.founder-img {
+  height: 280px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 1rem;
+  display: block;
+}
+.portfolio-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px 16px 0 0;
+}
+.portfolio-body {
+  padding: 1.25rem;
+}
+.portfolio-card {
+  padding: 0;
+}
+.portfolio-card img {
+  height: 260px;
+  object-fit: cover;
+}
+
+.contact-grid {
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: start;
+}
+.contact-card,
+.form-card {
+  padding: 1.5rem;
+}
+.contact-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+.contact-item {
+  padding: 1rem 1.1rem;
+  border-radius: 14px;
+  background: rgba(247, 244, 239, 0.9);
+  border: 1px solid rgba(30, 30, 29, 0.05);
+}
+.contact-item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+.contact-item a {
+  color: var(--terracotta);
+  font-weight: 600;
+}
+
+.form-card form {
+  display: grid;
+  gap: 1rem;
+}
+.input-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+  margin-bottom: 0.45rem;
+  color: rgba(30, 30, 29, 0.82);
+}
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid rgba(30, 30, 29, 0.12);
+  border-radius: 12px;
+  background: var(--white);
+  padding: 0.9rem 1rem;
+  color: var(--charcoal);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: rgba(184, 111, 82, 0.6);
+  box-shadow: 0 0 0 4px rgba(184, 111, 82, 0.08);
+}
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+.form-card .btn {
+  width: fit-content;
+}
+
+.faq-list {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.2rem;
+}
+.faq-item {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(30, 30, 29, 0.06);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+}
+.faq-item strong {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.site-footer {
+  background: var(--charcoal);
+  color: var(--white);
+  padding: 4rem 0 1.2rem;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+.site-footer p,
+.site-footer li,
+.site-footer a {
+  color: rgba(255, 255, 255, 0.78);
+}
+.site-footer h4 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+.footer-links li {
+  margin-bottom: 0.7rem;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.84rem;
+}
+
+/* FIXED: notice works with both hidden attribute AND .visible */
+.notice {
+  margin-top: 1rem;
+  border-radius: 12px;
+  background: rgba(105, 112, 90, 0.1);
+  color: var(--olive-green);
+  border: 1px solid rgba(105, 112, 90, 0.2);
+  padding: 0.9rem 1rem;
+  font-weight: 600;
+}
+.notice[hidden] {
+  display: none !important;
+}
+.notice.visible {
+  display: block;
+}
+
+/* ===== RESPONSIVE - FIXED: merged all into one place ===== */
+@media (max-width: 1024px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 980px) {
+  .rooms-grid,
+  .product-grid,
+  .services-grid,
+  .portfolio-grid,
+  .testimonial-grid,
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .feature-panel,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .main-nav {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0 1.2rem;
+  }
+  .main-nav.open {
+    display: flex;
+  }
+  .hero {
+    min-height: 60vh;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .brand-text strong {
+    font-size: 1.2rem;
+  }
+  .top-strip .container,
+  .brand-bar,
+  .cta-banner,
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .rooms-grid,
+  .product-grid,
+  .services-grid,
+  .portfolio-grid,
+  .testimonial-grid,
+  .info-grid,
+  .footer-grid,
+  .stats-grid,
+  .input-row {
+    grid-template-columns: 1fr;
+  }
+  .hero-content {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  .cta-banner {
+    padding: 1.5rem;
+  }
+}
