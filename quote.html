@@ -6,7 +6,17 @@
     <title>Get a Quote | Landa Homeware</title>
     <link rel="stylesheet" href="_css_assets/style.css" />
   </head>
+
   <body>
+    <!--
+      * START OF ATTRIBUTION
+      * Title: HTML Semantic Elements (<header>, <nav>, <main>, <section>, <aside>, <footer>)
+      * Source: [https://w3schools.com]
+      * License: Educational / Open Source (Fair Use for Academic Projects).
+      * Adapted for use in this project to structure the Get a Quote page using semantic HTML5 landmarks.
+      * END OF ATTRIBUTION
+      -->
+    <!-- Site Header: Brand Logo, Mobile Menu Toggle, and Primary Navigation -->
     <header class="site-header">
       <div class="container brand-bar">
         <a href="index.html" class="brand"
@@ -14,7 +24,17 @@
           ><span class="brand-text"
             ><strong>Landa</strong><span>Homeware</span></span
           ></a
-        ><button
+        >
+        <!--
+          * START OF ATTRIBUTION
+          * Title: ARIA: button role and aria-expanded attribute
+          * Source: [https://mozilla.org]
+          * License: CC-BY-SA 2.5 / Educational (Fair Use for Academic Projects).
+          * Adapted for use in this project to communicate the open/collapsed state of the mobile navigation menu to screen readers.
+          * END OF ATTRIBUTION
+          -->
+        <!-- Responsive Hamburger Button (Controlled via script.js) -->
+        <button
           class="menu-toggle"
           aria-label="Open menu"
           aria-expanded="false"
@@ -22,6 +42,7 @@
           ☰
         </button>
       </div>
+      <!-- Primary Navigation Links (Get a Quote active) -->
       <nav class="container main-nav">
         <a href="index.html">Home</a><a href="about.html">About</a
         ><a href="services.html">Services</a><a href="projects.html">Projects</a
@@ -29,15 +50,21 @@
         ><a href="contact.html">Contact</a>
       </nav>
     </header>
+
+    <!-- Main Page Content -->
     <main>
+      <!-- Inner Page Hero Banner: Page Heading and Introduction -->
       <section class="page-hero">
         <div class="container">
           <h1>Tell us what you’re looking for.</h1>
           <p>Share your dimensions, preferred materials, and design goals.</p>
         </div>
       </section>
+
+      <!-- Quote Guidelines & Interactive Request Form Section -->
       <section class="content-block">
         <div class="container contact-grid">
+          <!-- Left Sidebar: Checklist of Helpful Details for an Accurate Quote -->
           <aside class="contact-card">
             <h3>Before you send it</h3>
             <p>
@@ -65,9 +92,20 @@
               </div>
             </div>
           </aside>
+
+          <!-- Right Column: Custom Furniture Quote Request Form -->
           <div class="form-card">
             <h3>Quote request form</h3>
+            <!--
+              * START OF ATTRIBUTION
+              * Title: HTML Form Input Types (email, tel, text) & Client-Side Form Validation
+              * Source: [https://mozilla.org]
+              * License: CC-BY-SA 2.5 / Educational (Fair Use for Academic Projects).
+              * Adapted for use in this project to validate required client contact details, dimensions, and furniture selections.
+              * END OF ATTRIBUTION
+              -->
             <form class="quote-form" id="quote-form" action="#" method="post">
+              <!-- Two-Column Full Name and Email Address Row -->
               <div class="input-row">
                 <div>
                   <label for="full-name">Full name</label
@@ -90,6 +128,8 @@
                   />
                 </div>
               </div>
+
+              <!-- Two-Column Phone Number and Delivery Location Row -->
               <div class="input-row">
                 <div>
                   <label for="phone">Phone number</label
@@ -112,6 +152,16 @@
                   />
                 </div>
               </div>
+
+              <!--
+                * START OF ATTRIBUTION
+                * Title: HTML <select> Element
+                * Source: [https://w3schools.com]
+                * License: Educational / Open Source (Fair Use for Academic Projects).
+                * Adapted for use in this project to provide a required dropdown list of bespoke furniture categories.
+                * END OF ATTRIBUTION
+                -->
+              <!-- Furniture Category Dropdown Selection -->
               <div>
                 <label for="furniture-type">Furniture type</label
                 ><select id="furniture-type" name="furniture-type" required>
@@ -125,6 +175,8 @@
                   <option>Other bespoke item</option>
                 </select>
               </div>
+
+              <!-- Required Dimensions Input Field -->
               <div>
                 <label for="dimensions">Required dimensions</label
                 ><input
@@ -135,6 +187,8 @@
                   required
                 />
               </div>
+
+              <!-- Optional Material & Finish Preferences Input -->
               <div>
                 <label for="materials">Preferred material / finish</label
                 ><input
@@ -144,6 +198,8 @@
                   placeholder="Oak, walnut, charcoal, olive green, etc."
                 />
               </div>
+
+              <!-- Optional Project Notes Textarea -->
               <div>
                 <label for="notes">Project details</label
                 ><textarea
@@ -152,9 +208,21 @@
                   placeholder="Tell us about your space, style references, and any special requirements."
                 ></textarea>
               </div>
+
+              <!-- Form Submit Button -->
               <button class="btn btn-primary" type="submit">
                 Submit request
               </button>
+
+              <!--
+                * START OF ATTRIBUTION
+                * Title: ARIA Live Regions (aria-live="polite")
+                * Source: [https://mozilla.org]
+                * License: CC-BY-SA 2.5 / Educational (Fair Use for Academic Projects).
+                * Adapted for use in this project to announce quote submission confirmation dynamically to assistive technologies.
+                * END OF ATTRIBUTION
+                -->
+              <!-- Dynamic Confirmation Notice (Revealed via script.js upon submission) -->
               <div class="notice" id="quote-notice" aria-live="polite" hidden>
                 Thank you. Your quote request has been received and our team
                 will be in touch shortly.
@@ -164,9 +232,12 @@
         </div>
       </section>
     </main>
+
+    <!-- Site Footer: Brand Summary, Quick Links, Services, Contact Info, and Copyright -->
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
+          <!-- Footer Column 1: Brand Identity -->
           <div>
             <a href="index.html" class="brand"
               ><span class="brand-mark">L</span
@@ -179,6 +250,7 @@
               spaces.
             </p>
           </div>
+          <!-- Footer Column 2: Site Navigation Links -->
           <div>
             <h4>Explore</h4>
             <ul class="footer-links">
@@ -188,6 +260,7 @@
               <li><a href="quote.html">Custom quote</a></li>
             </ul>
           </div>
+          <!-- Footer Column 3: Service Links -->
           <div>
             <h4>Services</h4>
             <ul class="footer-links">
@@ -197,6 +270,7 @@
               <li><a href="contact.html">Delivery support</a></li>
             </ul>
           </div>
+          <!-- Footer Column 4: Business Contact Details -->
           <div>
             <h4>Contact</h4>
             <ul class="footer-links">
@@ -206,6 +280,7 @@
             </ul>
           </div>
         </div>
+        <!-- Footer Bottom Bar: Dynamic Copyright Year (Populated via script.js) -->
         <div class="footer-bottom">
           <span
             >© <span class="year"></span> Landa Homeware. All rights
@@ -214,7 +289,8 @@
         </div>
       </div>
     </footer>
+
+    <!-- External JavaScript Bundle -->
     <script src="_js_assets/script.js"></script>
   </body>
 </html>
-

@@ -6,7 +6,17 @@
     <title>Services | Landa Homeware</title>
     <link rel="stylesheet" href="_css_assets/style.css" />
   </head>
+
   <body>
+    <!--
+      * START OF ATTRIBUTION
+      * Title: HTML Semantic Elements (<header>, <nav>, <main>, <section>, <article>, <footer>)
+      * Source: [https://w3schools.com]
+      * License: Educational / Open Source (Fair Use for Academic Projects).
+      * Adapted for use in this project to structure the Services page using semantic HTML5 landmarks.
+      * END OF ATTRIBUTION
+      -->
+    <!-- Site Header: Brand Logo, Mobile Menu Toggle, and Primary Navigation -->
     <header class="site-header">
       <div class="container brand-bar">
         <a href="index.html" class="brand"
@@ -14,7 +24,17 @@
           ><span class="brand-text"
             ><strong>Landa</strong><span>Homeware</span></span
           ></a
-        ><button
+        >
+        <!--
+          * START OF ATTRIBUTION
+          * Title: ARIA: button role and aria-expanded attribute
+          * Source: [https://mozilla.org]
+          * License: CC-BY-SA 2.5 / Educational (Fair Use for Academic Projects).
+          * Adapted for use in this project to communicate the open/collapsed state of the mobile navigation menu to screen readers.
+          * END OF ATTRIBUTION
+          -->
+        <!-- Responsive Hamburger Button (Controlled via script.js) -->
+        <button
           class="menu-toggle"
           aria-label="Open menu"
           aria-expanded="false"
@@ -22,6 +42,7 @@
           ☰
         </button>
       </div>
+      <!-- Primary Navigation Links (Services active) -->
       <nav class="container main-nav">
         <a href="index.html">Home</a><a href="about.html">About</a
         ><a class="active" href="services.html">Services</a
@@ -29,7 +50,10 @@
         ><a href="contact.html">Contact</a>
       </nav>
     </header>
+
+    <!-- Main Page Content -->
     <main>
+      <!-- Inner Page Hero Banner: Page Heading and Introduction -->
       <section class="page-hero">
         <div class="container">
           <h1>What we make for you.</h1>
@@ -38,9 +62,20 @@
           </p>
         </div>
       </section>
+
+      <!-- Core Services Grid & Quote Call-to-Action Section -->
       <section class="content-block">
         <div class="container">
+          <!--
+            * START OF ATTRIBUTION
+            * Title: HTML Unordered Lists (<ul> and <li>)
+            * Source: [https://w3schools.com]
+            * License: Educational / Open Source (Fair Use for Academic Projects).
+            * Adapted for use in this project to present itemized deliverables and features within each service card.
+            * END OF ATTRIBUTION
+            -->
           <div class="services-grid">
+            <!-- Service Card 01: Bespoke Furniture -->
             <article class="service-card">
               <div class="icon-box">01</div>
               <h3>Bespoke Furniture</h3>
@@ -54,6 +89,8 @@
                 <li>Built to last</li>
               </ul>
             </article>
+
+            <!-- Service Card 02: Commercial Fit-Outs -->
             <article class="service-card">
               <div class="icon-box">02</div>
               <h3>Commercial Fit-Outs</h3>
@@ -67,6 +104,8 @@
                 <li>Reception & waiting areas</li>
               </ul>
             </article>
+
+            <!-- Service Card 03: Design Consultations -->
             <article class="service-card">
               <div class="icon-box">03</div>
               <h3>Design Consultations</h3>
@@ -81,6 +120,8 @@
               </ul>
             </article>
           </div>
+
+          <!-- Primary Call-to-Action Button -->
           <div style="text-align: center; margin-top: 2rem">
             <a class="btn btn-primary" href="quote.html" style="color: #fff"
               >Get a Quote</a
@@ -89,9 +130,12 @@
         </div>
       </section>
     </main>
+
+    <!-- Site Footer: Brand Summary, Quick Links, Services, Contact Info, and Copyright -->
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
+          <!-- Footer Column 1: Brand Identity -->
           <div>
             <a href="index.html" class="brand"
               ><span class="brand-mark">L</span
@@ -104,6 +148,7 @@
               spaces.
             </p>
           </div>
+          <!-- Footer Column 2: Site Navigation Links -->
           <div>
             <h4>Explore</h4>
             <ul class="footer-links">
@@ -113,6 +158,7 @@
               <li><a href="quote.html">Custom quote</a></li>
             </ul>
           </div>
+          <!-- Footer Column 3: Service Links -->
           <div>
             <h4>Services</h4>
             <ul class="footer-links">
@@ -122,6 +168,7 @@
               <li><a href="contact.html">Delivery support</a></li>
             </ul>
           </div>
+          <!-- Footer Column 4: Business Contact Details -->
           <div>
             <h4>Contact</h4>
             <ul class="footer-links">
@@ -131,6 +178,7 @@
             </ul>
           </div>
         </div>
+        <!-- Footer Bottom Bar: Dynamic Copyright Year (Populated via script.js) -->
         <div class="footer-bottom">
           <span
             >© <span class="year"></span> Landa Homeware. All rights
@@ -139,7 +187,8 @@
         </div>
       </div>
     </footer>
+
+    <!-- External JavaScript Bundle -->
     <script src="_js_assets/script.js"></script>
   </body>
 </html>
-

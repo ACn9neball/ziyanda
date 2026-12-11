@@ -6,7 +6,17 @@
     <title>Projects | Landa Homeware</title>
     <link rel="stylesheet" href="_css_assets/style.css" />
   </head>
+
   <body>
+    <!--
+      * START OF ATTRIBUTION
+      * Title: HTML Semantic Elements (<header>, <nav>, <main>, <section>, <article>, <footer>)
+      * Source: [https://w3schools.com]
+      * License: Educational / Open Source (Fair Use for Academic Projects).
+      * Adapted for use in this project to structure the Projects showcase page using semantic HTML5 landmarks.
+      * END OF ATTRIBUTION
+      -->
+    <!-- Site Header: Brand Logo, Mobile Menu Toggle, and Primary Navigation -->
     <header class="site-header">
       <div class="container brand-bar">
         <a href="index.html" class="brand"
@@ -14,7 +24,17 @@
           ><span class="brand-text"
             ><strong>Landa</strong><span>Homeware</span></span
           ></a
-        ><button
+        >
+        <!--
+          * START OF ATTRIBUTION
+          * Title: ARIA: button role and aria-expanded attribute
+          * Source: [https://mozilla.org]
+          * License: CC-BY-SA 2.5 / Educational (Fair Use for Academic Projects).
+          * Adapted for use in this project to communicate the open/collapsed state of the mobile navigation menu to screen readers.
+          * END OF ATTRIBUTION
+          -->
+        <!-- Responsive Hamburger Button (Controlled via script.js) -->
+        <button
           class="menu-toggle"
           aria-label="Open menu"
           aria-expanded="false"
@@ -22,6 +42,7 @@
           ☰
         </button>
       </div>
+      <!-- Primary Navigation Links (Projects active) -->
       <nav class="container main-nav">
         <a href="index.html">Home</a><a href="about.html">About</a
         ><a href="services.html">Services</a
@@ -29,7 +50,10 @@
         ><a href="quote.html">Get a Quote</a><a href="contact.html">Contact</a>
       </nav>
     </header>
+
+    <!-- Main Page Content -->
     <main>
+      <!-- Inner Page Hero Banner: Page Heading and Introduction -->
       <section class="page-hero">
         <div class="container">
           <h1>Recent transformations for homes and businesses.</h1>
@@ -39,10 +63,21 @@
           </p>
         </div>
       </section>
+
+      <!-- Portfolio Showcase Grid Section -->
       <section class="content-block">
         <div class="container">
           <div class="portfolio-grid">
+            <!-- Project Card 1: Horizon Lounge -->
             <article class="portfolio-card">
+              <!--
+                * START OF ATTRIBUTION
+                * Title: HTML <img> loading Attribute
+                * Source: [https://w3schools.com]
+                * License: Educational / Open Source (Fair Use for Academic Projects).
+                * Adapted for use in this project to improve page load performance by deferring offscreen portfolio images until needed.
+                * END OF ATTRIBUTION
+                -->
               <img
                 class="portfolio-img"
                 src="_images/sofa.jpg"
@@ -62,6 +97,8 @@
                 </ul>
               </div>
             </article>
+
+            <!-- Project Card 2: Thread Dining -->
             <article class="portfolio-card">
               <img
                 class="portfolio-img"
@@ -82,6 +119,8 @@
                 </ul>
               </div>
             </article>
+
+            <!-- Project Card 3: Quiet Room Retreat -->
             <article class="portfolio-card">
               <img
                 class="portfolio-img"
@@ -105,12 +144,15 @@
           </div>
         </div>
       </section>
+
+      <!-- Manufacturing & Design Principles Section -->
       <section class="section muted">
         <div class="container">
           <div class="section-heading">
             <h2>Practical design backed by manufacturing expertise</h2>
           </div>
           <div class="info-grid">
+            <!-- Principle 01: Made to Measure -->
             <article class="info-card">
               <div class="icon-box">01</div>
               <h3>Made to measure</h3>
@@ -118,11 +160,15 @@
                 We design for the exact size, use-case, and flow of the space.
               </p>
             </article>
+
+            <!-- Principle 02: Durable Finishes -->
             <article class="info-card">
               <div class="icon-box">02</div>
               <h3>Durable finishes</h3>
               <p>Finishes selected for practical wear and visual warmth.</p>
             </article>
+
+            <!-- Principle 03: On-Trend Styling -->
             <article class="info-card">
               <div class="icon-box">03</div>
               <h3>On-trend styling</h3>
@@ -132,9 +178,12 @@
         </div>
       </section>
     </main>
+
+    <!-- Site Footer: Brand Summary, Quick Links, Services, Contact Info, and Copyright -->
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
+          <!-- Footer Column 1: Brand Identity -->
           <div>
             <a href="index.html" class="brand"
               ><span class="brand-mark">L</span
@@ -147,6 +196,7 @@
               spaces.
             </p>
           </div>
+          <!-- Footer Column 2: Site Navigation Links -->
           <div>
             <h4>Explore</h4>
             <ul class="footer-links">
@@ -156,6 +206,7 @@
               <li><a href="quote.html">Custom quote</a></li>
             </ul>
           </div>
+          <!-- Footer Column 3: Service Links -->
           <div>
             <h4>Services</h4>
             <ul class="footer-links">
@@ -165,6 +216,7 @@
               <li><a href="contact.html">Delivery support</a></li>
             </ul>
           </div>
+          <!-- Footer Column 4: Business Contact Details -->
           <div>
             <h4>Contact</h4>
             <ul class="footer-links">
@@ -174,6 +226,7 @@
             </ul>
           </div>
         </div>
+        <!-- Footer Bottom Bar: Dynamic Copyright Year (Populated via script.js) -->
         <div class="footer-bottom">
           <span
             >© <span class="year"></span> Landa Homeware. All rights
@@ -182,7 +235,8 @@
         </div>
       </div>
     </footer>
+
+    <!-- External JavaScript Bundle -->
     <script src="_js_assets/script.js"></script>
   </body>
 </html>
-

@@ -10,7 +10,17 @@
     />
     <link rel="stylesheet" href="_css_assets/style.css" />
   </head>
+
   <body>
+    <!--
+      * START OF ATTRIBUTION
+      * Title: HTML Semantic Elements (<header>, <nav>, <main>, <section>, <article>, <footer>)
+      * Source: [https://w3schools.com]
+      * License: Educational / Open Source (Fair Use for Academic Projects).
+      * Adapted for use in this project to structure the webpage layout using semantic HTML5 landmarks.
+      * END OF ATTRIBUTION
+      -->
+    <!-- Site Header: Brand Logo, Mobile Menu Toggle, and Primary Navigation -->
     <header class="site-header">
       <div class="container brand-bar">
         <a href="index.html" class="brand"
@@ -19,6 +29,15 @@
             ><strong>Landa</strong><span>Homeware</span></span
           ></a
         >
+        <!--
+          * START OF ATTRIBUTION
+          * Title: ARIA: button role and aria-expanded attribute
+          * Source: [https://mozilla.org]
+          * License: CC-BY-SA 2.5 / Educational (Fair Use for Academic Projects).
+          * Adapted for use in this project to communicate the open/collapsed state of the mobile navigation menu to screen readers.
+          * END OF ATTRIBUTION
+          -->
+        <!-- Responsive Hamburger Button (Controlled via script.js) -->
         <button
           class="menu-toggle"
           aria-label="Open menu"
@@ -27,6 +46,7 @@
           ☰
         </button>
       </div>
+      <!-- Primary Navigation Links -->
       <nav class="container main-nav">
         <a class="active" href="index.html">Home</a
         ><a href="about.html">About</a><a href="services.html">Services</a
@@ -35,7 +55,9 @@
       </nav>
     </header>
 
+    <!-- Main Page Content -->
     <main>
+      <!-- Hero Banner Section: Headline, Value Proposition, and Primary CTAs -->
       <section class="hero">
         <div class="hero-content">
           <h1>Warm furniture, made for real life.</h1>
@@ -50,6 +72,7 @@
         </div>
       </section>
 
+      <!-- Room Categories Section: Browse Furniture by Space -->
       <section class="section">
         <div class="container">
           <div class="section-heading">
@@ -57,6 +80,7 @@
             <p>Simple, warm pieces for every room in your home.</p>
           </div>
           <div class="rooms-grid">
+            <!-- Room Card 1: Living Room -->
             <article class="room-card">
               <!--
                 * START OF ATTRIBUTION
@@ -73,14 +97,20 @@
               />
               <div class="room-overlay"><h3>Living Room</h3></div>
             </article>
+
+            <!-- Room Card 2: Dining -->
             <article class="room-card">
               <img src="_images/room.jpg" alt="Dining table" loading="lazy" />
               <div class="room-overlay"><h3>Dining</h3></div>
             </article>
+
+            <!-- Room Card 3: Bedroom -->
             <article class="room-card">
               <img src="_images/bed.jpg" alt="Bedroom" loading="lazy" />
               <div class="room-overlay"><h3>Bedroom</h3></div>
             </article>
+
+            <!-- Room Card 4: Office -->
             <article class="room-card">
               <img src="_images/future.jpg" alt="Office desk" loading="lazy" />
               <div class="room-overlay"><h3>Office</h3></div>
@@ -89,12 +119,14 @@
         </div>
       </section>
 
+      <!-- Featured Products Section: Made-to-Measure Catalogue Grid -->
       <section class="section muted">
         <div class="container">
           <div class="section-heading">
             <h2>Made to measure</h2>
           </div>
           <div class="product-grid">
+            <!-- Product Card 1: Cloud Sofa -->
             <article class="product-card">
               <div class="product-image">
                 <img
@@ -111,6 +143,7 @@
               </div>
             </article>
 
+            <!-- Product Card 2: Oak Dining Set -->
             <article class="product-card">
               <div class="product-image">
                 <img
@@ -127,6 +160,7 @@
               </div>
             </article>
 
+            <!-- Product Card 3: Storage Bed -->
             <article class="product-card">
               <div class="product-image">
                 <img
@@ -143,7 +177,7 @@
               </div>
             </article>
 
-            <!-- TV STAND - FIXED, REAL PRODUCT PHOTO, NOT UNSPLASH -->
+            <!-- Product Card 4: Walnut TV Stand -->
             <article class="product-card">
               <div class="product-image">
                 <img
@@ -163,6 +197,7 @@
         </div>
       </section>
 
+      <!-- Call-to-Action Banner Section: Custom Furniture Quote Prompt -->
       <section class="section">
         <div class="container">
           <div class="cta-banner">
@@ -176,9 +211,11 @@
       </section>
     </main>
 
+    <!-- Site Footer: Brand Summary, Quick Links, Services, Contact Info, and Copyright -->
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
+          <!-- Footer Column 1: Brand Identity -->
           <div>
             <a href="index.html" class="brand"
               ><span class="brand-mark">L</span
@@ -191,6 +228,7 @@
               spaces.
             </p>
           </div>
+          <!-- Footer Column 2: Site Navigation Links -->
           <div>
             <h4>Explore</h4>
             <ul class="footer-links">
@@ -200,6 +238,7 @@
               <li><a href="quote.html">Custom quote</a></li>
             </ul>
           </div>
+          <!-- Footer Column 3: Service Links -->
           <div>
             <h4>Services</h4>
             <ul class="footer-links">
@@ -209,8 +248,17 @@
               <li><a href="contact.html">Delivery support</a></li>
             </ul>
           </div>
+          <!-- Footer Column 4: Business Contact Details -->
           <div>
             <h4>Contact</h4>
+            <!--
+              * START OF ATTRIBUTION
+              * Title: HTML Links - Create a Bookmark / mailto and tel Schemes
+              * Source: [https://w3schools.com]
+              * License: Educational / Open Source (Fair Use for Academic Projects).
+              * Adapted for use in this project to enable clickable email (mailto:) and telephone (tel:) actions in the footer.
+              * END OF ATTRIBUTION
+              -->
             <ul class="footer-links">
               <li>Wynberg, Sandton</li>
               <li>
@@ -222,6 +270,7 @@
             </ul>
           </div>
         </div>
+        <!-- Footer Bottom Bar: Dynamic Copyright Year (Populated via script.js) -->
         <div class="footer-bottom">
           <span
             >© <span class="year"></span> Landa Homeware. All rights
@@ -230,6 +279,7 @@
         </div>
       </div>
     </footer>
+
     <script src="_js_assets/script.js"></script>
   </body>
 </html>

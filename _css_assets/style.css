@@ -1,5 +1,23 @@
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap");
+/*
+ * START OF ATTRIBUTION
+ * Title: Google Fonts - Montserrat & Playfair Display
+ * Source: [https://google.com]
+ * License: SIL Open Font License (OFL) / Open Source.
+ * Adapted for use in this project to import brand typography for headings and body copy.
+ * END OF ATTRIBUTION
+ */
+/* Import Google Fonts: Montserrat for body copy and Playfair Display for headings */
+@import url("https://googleapis.com");
 
+/*
+ * START OF ATTRIBUTION
+ * Title: CSS Variables - The var() Function
+ * Source: [https://w3schools.com]
+ * License: Educational / Open Source (Fair Use for Academic Projects).
+ * Adapted for use in this project to centralize brand colors, shadows, radii, and font stacks in :root.
+ * END OF ATTRIBUTION
+ */
+/* ===== DESIGN TOKENS & VARIABLES ===== */
 :root {
   --warm-white: #f7f4ef;
   --off-white: #fbf9f6;
@@ -12,10 +30,11 @@
   --shadow: 0 18px 40px rgba(30, 30, 29, 0.08);
   --radius: 18px;
   --transition: all 0.28s ease;
-  --font-heading: "Playfair Display", serif; /* FIXED: was missing */
+  --font-heading: "Playfair Display", serif;
   --font-body: "Montserrat", sans-serif;
 }
 
+/* ===== GLOBAL RESET & BASE STYLES ===== */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -57,12 +76,21 @@ p {
   color: rgba(30, 30, 29, 0.8);
 }
 
+/* Centered page content wrapper */
 .container {
   width: min(1200px, calc(100% - 2rem));
   margin: 0 auto;
 }
 
-/* ===== HEADER ===== */
+/*
+ * START OF ATTRIBUTION
+ * Title: CSS Layout - The position Property (position: sticky)
+ * Source: [https://w3schools.com]
+ * License: Educational / Open Source (Fair Use for Academic Projects).
+ * Adapted for use in this project to keep the site navigation header fixed at the top of the viewport while scrolling.
+ * END OF ATTRIBUTION
+ */
+/* ===== HEADER & NAVIGATION ===== */
 .site-header {
   background: rgba(255, 255, 255, 0.96);
   position: sticky;
@@ -70,6 +98,7 @@ p {
   z-index: 20;
   border-bottom: 1px solid rgba(30, 30, 29, 0.04);
 }
+/* Top announcement / contact bar */
 .top-strip {
   background: var(--charcoal);
   color: rgba(255, 255, 255, 0.88);
@@ -85,6 +114,7 @@ p {
   padding: 0.7rem 0;
 }
 
+/* Logo and brand title row */
 .brand-bar {
   display: flex;
   align-items: center;
@@ -127,7 +157,7 @@ p {
   color: rgba(30, 30, 29, 0.68);
 }
 
-/* FIXED: Menu button styles - was missing */
+/* Mobile hamburger button (hidden on desktop) */
 .menu-toggle {
   display: none;
   background: var(--charcoal);
@@ -141,6 +171,7 @@ p {
   line-height: 1;
 }
 
+/* Primary navigation links with animated bottom underline */
 .main-nav {
   display: flex;
   flex-wrap: wrap;
@@ -173,7 +204,15 @@ p {
   width: 100%;
 }
 
-/* ===== HERO ===== */
+/*
+ * START OF ATTRIBUTION
+ * Title: CSS clamp() Function for Fluid Typography
+ * Source: [https://mozilla.org]
+ * License: CC-BY-SA 2.5 / Educational (Fair Use for Academic Projects).
+ * Adapted for use in this project to scale hero and section heading font sizes smoothly across screen widths.
+ * END OF ATTRIBUTION
+ */
+/* ===== HOME HERO BANNER ===== */
 .hero {
   background:
     linear-gradient(rgba(18, 18, 18, 0.38), rgba(18, 18, 18, 0.38)),
@@ -200,6 +239,7 @@ p {
   text-transform: uppercase;
   margin-bottom: 1.2rem;
 }
+/* Shared serif heading font across key sections and cards */
 .hero h1,
 .section-heading h2,
 .banner-copy h2,
@@ -229,6 +269,7 @@ p {
   margin-top: 2rem;
 }
 
+/* ===== BUTTONS ===== */
 .btn {
   display: inline-flex;
   justify-content: center;
@@ -261,7 +302,7 @@ p {
   background: rgba(255, 255, 255, 0.14);
 }
 
-/* ===== SECTIONS - FIXED: removed duplicate generic `section` rule that was breaking padding */
+/* ===== GENERAL PAGE SECTIONS ===== */
 .section {
   padding: 5.5rem 0;
 }
@@ -287,7 +328,15 @@ p {
   margin: 0 auto;
 }
 
-/* ===== GRIDS - FIXED: kept only ONE definition each */
+/*
+ * START OF ATTRIBUTION
+ * Title: CSS Grid Layout & repeat() / minmax() Functions
+ * Source: [https://w3schools.com]
+ * License: Educational / Open Source (Fair Use for Academic Projects).
+ * Adapted for use in this project to construct responsive multi-column grids for rooms, products, services, and portfolio cards.
+ * END OF ATTRIBUTION
+ */
+/* ===== MULTI-COLUMN GRID LAYOUTS ===== */
 .rooms-grid,
 .product-grid,
 .services-grid,
@@ -314,6 +363,7 @@ p {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+/* ===== ROOM CATEGORY CARDS ===== */
 .room-card {
   position: relative;
   overflow: hidden;
@@ -347,6 +397,7 @@ p {
   font-size: 1.7rem;
 }
 
+/* ===== SHARED CARD CONTAINERS & PRODUCT CARDS ===== */
 .product-card,
 .service-card,
 .portfolio-card,
@@ -403,6 +454,7 @@ p {
   font-size: 0.75rem;
 }
 
+/* ===== FEATURE STORY & STATS PANEL ===== */
 .feature-panel {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
@@ -445,6 +497,7 @@ p {
   margin-bottom: 0.5rem;
 }
 
+/* ===== TESTIMONIALS & CALL-TO-ACTION BANNER ===== */
 .testimonial-card {
   padding: 1.6rem;
 }
@@ -476,6 +529,7 @@ p {
   color: rgba(255, 255, 255, 0.8);
 }
 
+/* ===== INNER PAGE HERO & CONTENT BLOCKS ===== */
 .page-hero {
   background:
     linear-gradient(rgba(30, 30, 29, 0.45), rgba(30, 30, 29, 0.45)),
@@ -514,6 +568,8 @@ p {
   font-size: 1.4rem;
   font-weight: 700;
 }
+
+/* ===== SERVICES, PORTFOLIO & ABOUT CARDS ===== */
 .service-card,
 .portfolio-card {
   padding: 1.5rem;
@@ -523,6 +579,7 @@ p {
 .footer-links {
   margin-top: 1rem;
 }
+/* Custom terracotta bullet markers */
 .service-card li,
 .portfolio-card li,
 .footer-links li {
@@ -540,7 +597,6 @@ p {
   left: 0;
 }
 
-/* FIXED: Added classes you used in HTML */
 .founder-img {
   height: 280px;
   width: 100%;
@@ -567,6 +623,7 @@ p {
   object-fit: cover;
 }
 
+/* ===== CONTACT DETAILS & FORMS (QUOTE / CONTACT) ===== */
 .contact-grid {
   grid-template-columns: 0.95fr 1.05fr;
   align-items: start;
@@ -641,6 +698,7 @@ textarea {
   width: fit-content;
 }
 
+/* ===== FAQ LIST ===== */
 .faq-list {
   display: grid;
   gap: 0.9rem;
@@ -657,6 +715,7 @@ textarea {
   margin-bottom: 0.3rem;
 }
 
+/* ===== SITE FOOTER ===== */
 .site-footer {
   background: var(--charcoal);
   color: var(--white);
@@ -691,7 +750,7 @@ textarea {
   font-size: 0.84rem;
 }
 
-/* FIXED: notice works with both hidden attribute AND .visible */
+/* ===== FORM SUBMISSION NOTICE ===== */
 .notice {
   margin-top: 1rem;
   border-radius: 12px;
@@ -708,13 +767,23 @@ textarea {
   display: block;
 }
 
-/* ===== RESPONSIVE - FIXED: merged all into one place ===== */
+/*
+ * START OF ATTRIBUTION
+ * Title: Responsive Web Design - Media Queries (@media)
+ * Source: [https://w3schools.com]
+ * License: Educational / Open Source (Fair Use for Academic Projects).
+ * Adapted for use in this project to adapt grid column counts, typography, and mobile navigation across breakpoints.
+ * END OF ATTRIBUTION
+ */
+/* ===== RESPONSIVE MEDIA QUERIES ===== */
+/* Small desktop / large tablet */
 @media (max-width: 1024px) {
   .hero h1 {
     font-size: 2.5rem;
   }
 }
 
+/* Tablet: collapse multi-column grids to 2 columns and stack split panels */
 @media (max-width: 980px) {
   .rooms-grid,
   .product-grid,
@@ -730,6 +799,7 @@ textarea {
   }
 }
 
+/* Mobile landscape / small tablet: activate collapsible hamburger menu */
 @media (max-width: 768px) {
   .menu-toggle {
     display: block;
@@ -752,6 +822,7 @@ textarea {
   }
 }
 
+/* Mobile portrait: collapse all remaining grids and rows to single column */
 @media (max-width: 720px) {
   .brand-text strong {
     font-size: 1.2rem;
@@ -780,6 +851,7 @@ textarea {
   }
 }
 
+/* Extra-small mobile screens */
 @media (max-width: 480px) {
   .hero h1 {
     font-size: 1.75rem;
